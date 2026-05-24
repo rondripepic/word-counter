@@ -23,6 +23,7 @@ public class App {
             chars[count - 1 - i] = chars[i];
             chars[i] = temp;
         }
-        System.out.println("The characters in the string are: " + Arrays.toString(chars));
+        input = String.join("", chars);
+        System.out.println("The string in reverse is: " + input);
     }
 }
