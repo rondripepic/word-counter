@@ -18,8 +18,9 @@ public class App {
         }
         System.out.println("The number of characters in the string is: " + count);
         count = chars.length;
-        for (int i = 0; i < count; i++) {
-            temp = input.substring(i, i + 1);
+        for (int i = 0; i < count / 2; i++) {
+            temp = chars[count - 1 - i];
+            chars[count - 1 - i] = chars[i];
             chars[i] = temp;
         }
         System.out.println("The characters in the string are: " + Arrays.toString(chars));
